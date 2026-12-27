@@ -1,0 +1,2188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+
+.navbar {
+    width: 100%;
+    height: 55px;
+    background-color: #1c1e2b;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 30px;
+}
+
+.logo {
+    color: white;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #20b5a9;
+}
+
+/* Hero Section */
+
+.hero {
+    height: 260px;
+    width: 100%;
+
+    background:
+    linear-gradient(rgba(15, 20, 30, 0.55),
+    rgba(15, 20, 30, 0.65)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+}
+
+.content {
+    width: 60%;
+    color: white;
+}
+
+.content h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    font-weight: bold;
+    line-height: 1.05;
+    margin-bottom: 12px;
+}
+
+.content p {
+    font-size: 16px;
+    line-height: 27px;
+    margin-bottom: 22px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.buttons a {
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn1 {
+    background-color: #20b5a9;
+    color: white;
+}
+
+.btn2 {
+    background-color: #ff9825;
+    color: white;
+}
+
+.btn1:hover {
+    background-color: #168d83;
+}
+
+.btn2:hover {
+    background-color: #e77e0c;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        padding: 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 300px;
+        padding: 40px 20px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .content h1 {
+        font-size: 35px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+}
+/* Introduction Section */
+
+.introduction {
+    background-color: #f0f9f8;
+    padding: 80px 0 20px;
+    min-height: 300px;
+}
+
+.intro-heading {
+    width: 64%;
+    margin: auto;
+    margin-bottom: 38px;
+
+}
+
+.intro-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #202333;
+    margin-bottom: 5px;
+}
+
+.intro-heading p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Heading Box */
+
+.heading-box {
+    width: 86%;
+    margin: auto;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 40px;
+}
+
+.heading-box h1 {
+    font-size: 30px;
+    color: #202333;
+}
+
+.heading-box h2 {
+    font-size: 24px;
+    color: #202333;
+}
+
+.heading-box h3 {
+    font-size: 20px;
+    color: #202333;
+}
+
+.heading-box h4 {
+    font-size: 16px;
+    color: #202333;
+}
+
+.heading-box h5 {
+    font-size: 14px;
+    color: #202333;
+}
+
+.heading-box h6 {
+    font-size: 12px;
+    color: #202333;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .intro-heading,
+    .heading-box {
+        width: 90%;
+    }
+
+}
+/* Paragraph Formatting Section */
+
+.format-section {
+    background-color: #f0f9f8;
+    padding: 25px 6.8%;
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* Cards */
+
+.format-card {
+    background-color: white;
+    border: 1px solid #e0dddd;
+    border-radius: 14px;
+    padding: 26px;
+    width: 50%;
+    min-height: 365px;
+    color: #252b3a;
+}
+
+.format-card h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-family: Arial, sans-serif;
+}
+
+/* Paragraphs */
+
+.format-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* Alignment */
+
+.left {
+    text-align: left;
+}
+
+.right {
+    text-align: right;
+}
+
+.center {
+    text-align: center;
+}
+
+.justify {
+    text-align: justify;
+}
+
+/* Labels */
+
+.format-card span {
+    display: inline-block;
+    background-color: #e3f2f0;
+    color: #51847e;
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* Horizontal Line */
+
+.format-card hr {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 18px 0;
+}
+
+/* Highlight */
+
+.format-card mark {
+    background-color: #fff0b8;
+    padding: 2px 4px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .format-section {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .format-card {
+        width: 100%;
+    }
+
+}
+/* Special Characters Section */
+
+.special-section {
+    background-color: #f8f7f5;
+    padding: 65px 6.8% 35px;
+}
+
+/* Heading */
+
+.special-heading {
+    margin-bottom: 38px;
+}
+
+.special-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #202333;
+    margin-bottom: 10px;
+}
+
+.special-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Container */
+
+.special-container {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+/* Entity Card */
+
+.entity-card {
+    width: 50%;
+    min-height: 384px;
+    background-color: white;
+    border: 1px solid #e3dddd;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.entity-card h3 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    color: #252b3a;
+}
+
+/* Table */
+
+.entity-card table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.entity-card th {
+    font-size: 15px;
+    padding: 12px 0;
+    border-bottom: 1px solid #ddd;
+    color: #252b3a;
+}
+
+.entity-card td {
+    padding: 12px 0;
+    font-size: 14px;
+    border-bottom: 1px solid #ddd;
+    color: #39404c;
+}
+
+.entity-card tr:last-child td {
+    border-bottom: none;
+}
+
+/* Code Preview */
+
+.code-container {
+    width: 50%;
+}
+
+.code-container h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #252b3a;
+}
+
+.code-container pre {
+    background-color: #222530;
+    color: #c5e69c;
+    padding: 22px;
+    border-radius: 14px;
+    min-height: 337px;
+    overflow-x: auto;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.code-container code {
+    font-family: monospace;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .special-section {
+        padding: 35px 20px;
+    }
+
+    .special-heading h1 {
+        font-size: 27px;
+    }
+
+    .special-container {
+        flex-direction: column;
+    }
+
+    .entity-card,
+    .code-container {
+        width: 100%;
+    }
+
+}
+/* Image Gallery */
+
+.gallery-section {
+    background-color: #f0f9f8;
+    padding: 65px 6.8%;
+}
+
+/* Heading */
+
+.gallery-heading {
+    margin-bottom: 38px;
+}
+
+.gallery-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #202333;
+    margin-bottom: 8px;
+}
+
+.gallery-heading p {
+    font-size: 16px;
+    color: #777;
+}
+
+/* Gallery Container */
+
+.gallery-container {
+    display: flex;
+    gap: 33px;
+    justify-content: space-between;
+}
+
+/* Gallery Card */
+
+.gallery-card {
+    width: 33.33%;
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid #e3dddd;
+    box-shadow: 0 4px 7px rgba(0,0,0,0.12);
+}
+
+/* Image Area */
+
+.gallery-image {
+    height: 240px;
+    background-color: #f2eee8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gallery-image img {
+    width: 130px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* HTML Image Border */
+
+.gallery-card:first-child .gallery-image img {
+    border: 3px solid #5b9f98;
+    border-radius: 4px;
+    padding: 12px;
+}
+
+/* Card Text */
+
+.gallery-text {
+    padding: 18px;
+}
+
+.gallery-text h3 {
+    font-size: 16px;
+    color: #252b3a;
+    margin-bottom: 6px;
+}
+
+.gallery-text p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .gallery-container {
+        flex-direction: column;
+    }
+
+    .gallery-card {
+        width: 100%;
+    }
+
+    .gallery-heading h1 {
+        font-size: 30px;
+    }
+
+}
+/* Live Updates Section */
+
+.updates-section {
+    background-color: #f8f7f5;
+    padding: 60px 13.5%;
+    min-height: 470px;
+}
+
+/* Heading */
+
+.updates-heading {
+    margin-bottom: 30px;
+}
+
+.updates-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202333;
+    margin-bottom: 8px;
+}
+
+.updates-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Marquee */
+
+.marquee {
+    width: 100%;
+    height: 44px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+}
+
+/* Moving Content */
+
+.marquee-content {
+    display: flex;
+    width: max-content;
+    white-space: nowrap;
+    animation: scroll 18s linear infinite;
+}
+
+.marquee-content span {
+    font-size: 14px;
+    font-weight: bold;
+    padding-right: 50px;
+}
+
+/* Animation */
+
+@keyframes scroll {
+
+    0% {
+        transform: translateX(100%);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+
+}
+
+/* First Marquee */
+
+.marquee1 {
+    background: linear-gradient(90deg, #239d91, #51b8ac);
+    color: white;
+}
+
+/* Second Marquee */
+
+.marquee2 {
+    background-color: #ff951d;
+    color: white;
+}
+
+/* Third Marquee */
+
+.marquee3 {
+    background: linear-gradient(90deg, #269e92, #54b9ae);
+    color: white;
+}
+
+/* Fourth Marquee */
+
+.marquee4 {
+    background-color: #e0f1f1;
+    color: #528a85;
+}
+
+/* Hover Pause */
+
+.marquee:hover .marquee-content {
+    animation-play-state: paused;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .updates-section {
+        padding: 40px 20px;
+    }
+
+    .updates-heading h1 {
+        font-size: 28px;
+    }
+
+}
+/* Available Courses Section */
+
+.courses-section {
+    background-color: #f0f9f8;
+    padding: 45px 13.5%;
+}
+
+/* Heading */
+
+.courses-heading {
+    margin-bottom: 32px;
+}
+
+.courses-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202333;
+    margin-bottom: 7px;
+}
+
+.courses-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Courses Container */
+
+.courses-container {
+    display: flex;
+    gap: 22px;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+/* Course Cards */
+
+.course-card {
+    width: 33.33%;
+    background-color: white;
+    border: 1px solid #e0dddd;
+    border-radius: 13px;
+    padding: 25px 22px;
+    color: #252b3a;
+}
+
+/* Card Heading */
+
+.course-card h3 {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* List Type */
+
+.course-card .type {
+    color: #888;
+    font-size: 12px;
+    margin: 15px 0 8px;
+}
+
+/* Lists */
+
+.course-card ul,
+.course-card ol {
+    padding-left: 20px;
+}
+
+.course-card li {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Nested Lists */
+
+.course-card ul ul {
+    padding-left: 20px;
+}
+
+.course-card ol ul {
+    margin-top: 5px;
+}
+
+/* None List */
+
+.course-card .none-list {
+    list-style-type: none;
+    padding-left: 20px;
+}
+
+/* Responsive */
+
+@media(max-width: 900px) {
+
+    .courses-section {
+        padding: 35px 20px;
+    }
+
+    .courses-container {
+        flex-direction: column;
+    }
+
+    .course-card {
+        width: 100%;
+    }
+
+    .courses-heading h1 {
+        font-size: 29px;
+    }
+
+}
+/* Technology Definitions */
+
+.definitions-section {
+    background-color: #f8f7f5;
+    padding: 45px 13.5%;
+}
+
+/* Heading */
+
+.definitions-heading {
+    margin-bottom: 32px;
+}
+
+.definitions-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202333;
+    margin-bottom: 7px;
+}
+
+.definitions-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Container */
+
+.definitions-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* Cards */
+
+.definition-card {
+    background-color: white;
+    border: 1px solid #e2dddd;
+    border-radius: 13px;
+    padding: 20px 18px;
+    min-height: 110px;
+}
+
+/* Card Heading */
+
+.definition-card h3 {
+    color: #4b9d96;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+/* Card Paragraph */
+
+.definition-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .definitions-section {
+        padding: 35px 20px;
+    }
+
+    .definitions-container {
+        grid-template-columns: 1fr;
+    }
+
+    .definitions-heading h1 {
+        font-size: 28px;
+    }
+
+}
+/* Quotes Section */
+
+.quotes-section {
+    background-color: #f0f9f8;
+    padding: 55px 13.5%;
+}
+
+/* Heading */
+
+.quotes-heading {
+    margin-bottom: 32px;
+}
+
+.quotes-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202333;
+    margin-bottom: 7px;
+}
+
+.quotes-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Container */
+
+.quotes-container {
+    display: flex;
+    gap: 22px;
+}
+
+/* Quote Card */
+
+.quote-card {
+    width: 50%;
+    min-height: 210px;
+    background-color: white;
+    border-left: 4px solid #4b9d96;
+    border-radius: 13px;
+    padding: 28px;
+}
+
+.quote-card blockquote {
+    font-size: 16px;
+    font-style: italic;
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.quote-card .author {
+    font-size: 13px;
+    font-weight: bold;
+    color: #252b3a;
+}
+
+/* Abbreviation Card */
+
+.abbr-card {
+    width: 50%;
+    min-height: 210px;
+    background-color: white;
+    border: 1px solid #e2dddd;
+    border-radius: 13px;
+    padding: 28px;
+}
+
+.abbr-card h3 {
+    font-size: 15px;
+    color: #252b3a;
+    margin-bottom: 20px;
+}
+
+.abbr-card p {
+    font-size: 14px;
+    color: #252b3a;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.abbr-card abbr {
+    text-decoration: underline dotted;
+    cursor: help;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .quotes-section {
+        padding: 35px 20px;
+    }
+
+    .quotes-container {
+        flex-direction: column;
+    }
+
+    .quote-card,
+    .abbr-card {
+        width: 100%;
+    }
+
+    .quotes-heading h1 {
+        font-size: 28px;
+    }
+
+}
+/* Styling Section */
+
+.styling-section {
+    background-color: #f8f7f5;
+    padding: 45px 15.8%;
+}
+
+/* Heading */
+
+.styling-heading {
+    margin-bottom: 30px;
+}
+
+.styling-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #202333;
+    margin-bottom: 7px;
+}
+
+.styling-heading p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Font Card */
+
+.font-card {
+    background-color: white;
+    border: 1px solid #e2dddd;
+    border-radius: 12px;
+    padding: 22px 20px;
+    margin-bottom: 26px;
+}
+
+.font-card h3 {
+    font-size: 15px;
+    margin-bottom: 18px;
+    color: #252b3a;
+}
+
+.font-card p {
+    margin-bottom: 8px;
+}
+
+/* Font Variations */
+
+.georgia {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: teal;
+}
+
+.courier {
+    font-family: "Courier New", monospace;
+    font-size: 14px;
+    color: orange;
+}
+
+.arial {
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    color: #c44d4d;
+}
+
+/* Center Box */
+
+.center-box {
+    background-color: #edf6f5;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    margin-bottom: 26px;
+}
+
+.center-box h2 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    color: #252b3a;
+    margin-bottom: 5px;
+}
+
+.center-box p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Horizontal Rules Card */
+
+.hr-card {
+    background-color: white;
+    border: 1px solid #e2dddd;
+    border-radius: 12px;
+    padding: 22px 20px;
+}
+
+.hr-card h3 {
+    font-size: 15px;
+    color: #252b3a;
+    margin-bottom: 18px;
+}
+
+.hr-card p {
+    font-size: 12px;
+    color: #888;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+
+/* Horizontal Lines */
+
+.hr-card hr {
+    border: none;
+}
+
+.hr1 {
+    width: 100%;
+    height: 1px;
+    background-color: #e5e5e5;
+}
+
+.hr2 {
+    width: 60%;
+    height: 3px;
+    background-color: #4b9d96;
+    margin: auto;
+}
+
+.hr3 {
+    width: 40%;
+    height: 3px;
+    background-color: orange;
+    margin-left: 0;
+}
+
+.hr4 {
+    width: 80%;
+    height: 4px;
+    background-color: #398b80;
+    margin-right: 0;
+    margin-left: auto;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .styling-section {
+        padding: 35px 20px;
+    }
+
+    .styling-heading h1 {
+        font-size: 26px;
+    }
+
+}
+/* Website Content Structure */
+
+.structure-section {
+    background-color: #f0f9f8;
+    padding: 45px 9.8%;
+}
+
+/* Heading */
+
+.structure-heading {
+    margin-bottom: 35px;
+}
+
+.structure-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202333;
+    margin-bottom: 8px;
+}
+
+.structure-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Chapter Cards */
+
+.chapter-card {
+    background-color: white;
+    border: 1px solid #e2dddd;
+    border-radius: 13px;
+    padding: 24px;
+    margin-bottom: 30px;
+}
+
+/* Chapter Heading */
+
+.chapter-card h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #252b3a;
+    margin-bottom: 8px;
+}
+
+/* Paragraph */
+
+.chapter-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+/* Lists */
+
+.chapter-card ol,
+.chapter-card ul {
+    padding-left: 23px;
+}
+
+.chapter-card li {
+    color: #252b3a;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Nested Lists */
+
+.chapter-card li ul,
+.chapter-card li ol {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+/* Bold Text */
+
+.chapter-card b {
+    color: #252b3a;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .structure-section {
+        padding: 35px 20px;
+    }
+
+    .structure-heading h1 {
+        font-size: 27px;
+    }
+
+    .chapter-card h2 {
+        font-size: 21px;
+    }
+
+}
+/* Success Story Section */
+
+.success-section {
+    background-color: #f8f7f5;
+    padding: 45px 10.2%;
+}
+
+/* Heading */
+
+.success-heading {
+    margin-bottom: 35px;
+}
+
+.success-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202333;
+    margin-bottom: 7px;
+}
+
+.success-heading p {
+    color: #777;
+    font-size: 15px;
+}
+
+/* Main Card */
+
+.success-card {
+    display: flex;
+    background-color: white;
+    border: 1px solid #e2dddd;
+    border-radius: 14px;
+    overflow: hidden;
+    width: 100%;
+}
+
+/* Image */
+
+.success-image {
+    width: 33%;
+    min-height: 375px;
+}
+
+.success-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Content */
+
+.success-content {
+    width: 67%;
+    padding: 28px 30px;
+}
+
+.success-content h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #202333;
+    margin-bottom: 8px;
+}
+
+/* Badge */
+
+.badge {
+    display: inline-block;
+    background-color: #e4f2f0;
+    color: #478d86;
+    padding: 5px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Quote */
+
+.success-content blockquote {
+    border-left: 4px solid #e99b42;
+    padding-left: 16px;
+    margin-bottom: 15px;
+    color: #777;
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+/* Paragraph */
+
+.success-content p {
+    font-size: 14px;
+    color: #252b3a;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Highlight */
+
+.success-content mark {
+    background-color: #fff0b8;
+    padding: 2px 4px;
+}
+
+.success-content .last-text {
+    color: #888;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media(max-width: 768px) {
+
+    .success-section {
+        padding: 35px 20px;
+    }
+
+    .success-card {
+        flex-direction: column;
+    }
+
+    .success-image {
+        width: 100%;
+        height: 300px;
+    }
+
+    .success-content {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .success-heading h1 {
+        font-size: 29px;
+    }
+
+}
+
+    </style>
+</head>
+
+<body>
+<!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">🎓 WebTech Portal</div>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Introduction</a></li>
+            <li><a href="#">Code</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Updates</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Definitions</a></li>
+            <li><a href="#">Quotes</a></li>
+            <li><a href="#">Styling</a></li>
+            <li><a href="#">Structure</a></li>
+            <li><a href="#">Success</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="content">
+
+            <h1>
+                Complete Web Technology<br>
+                Learning Portal
+            </h1>
+
+            <p>
+                A comprehensive single-page educational website demonstrating all fundamental HTML
+                concepts - from basic structure to advanced formatting and layout.
+            </p>
+
+            <div class="buttons">
+                <a href="#" class="btn1">Start Learning →</a>
+                <a href="#" class="btn2">View Courses</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Introduction Section -->
+
+<section class="introduction">
+
+    <div class="intro-heading">
+        <h2 >📘 Introduction to HTML</h2>
+        <p>Explore every heading level and text formatting tag available in HTML.</p>
+    </div>
+
+    <div class="heading-box">
+
+        <h1>Heading 1 - The Main Title</h1>
+        <h2>Heading 2 - Section Title</h2>
+        <h3>Heading 3 - Subsection</h3>
+        <h4>Heading 4 - Topic</h4>
+        <h5>Heading 5 - Subtopic</h5>
+        <h6>Heading 6 - Detail</h6>
+
+    </div>
+
+</section>
+
+<!-- Paragraph Alignment Section -->
+
+<section class="format-section">
+
+    <div class="format-card">
+
+        <h3>Paragraph Alignments</h3>
+
+        <p class="left">
+            <span>Left</span>
+            This paragraph is aligned to the left, which is the default alignment for most text content on the web.
+        </p>
+
+        <p class="right">
+            <span>Right</span>
+            This paragraph is right-aligned, often used for dates or signatures.
+        </p>
+
+        <p class="center">
+            <span>Center</span>
+            This paragraph is centered, commonly used for headings and titles.
+        </p>
+
+        <p class="justify">
+            <span>Justify</span>
+            This paragraph is justified. The text stretches so that each line has equal width, creating a clean block appearance similar to newspapers and books.
+        </p>
+
+    </div>
+
+
+    <!-- Line Breaks & Formatting -->
+
+    <div class="format-card">
+
+        <h3>Line Breaks & Formatting</h3>
+
+        <p>
+            HTML stands for <strong>HyperText Markup Language.</strong><br>
+
+            It was created by <i>Tim Berners-Lee</i> in 1991.<br>
+
+            HTML is the <u>backbone</u> of every website.
+        </p>
+
+        <hr>
+
+        <p>
+            <b>Strong emphasis</b> vs <em>emphasis</em><br>
+
+            <big>Big text</big> vs <small>Small text</small><br>
+
+            H<sub>2</sub>O is water. E = mc<sup>2</sup><br>
+
+            <mark>Highlighted text</mark> and
+            <del>deleted text</del>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Special Characters & Code Display -->
+
+<section class="special-section">
+
+    <div class="special-heading">
+        <h1>🔣 Special Characters & Code Display</h1>
+        <p>HTML entities and preformatted code blocks.</p>
+    </div>
+
+    <div class="special-container">
+
+        <!-- HTML Entities Table -->
+
+        <div class="entity-card">
+
+            <h3>HTML Entities</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Entity</th>
+                        <th>Symbol</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>&amp;nbsp;</td>
+                        <td>(space)</td>
+                        <td>Non-breaking space</td>
+                    </tr>
+
+                    <tr>
+                        <td>&amp;lt;</td>
+                        <td>&lt;</td>
+                        <td>Less than</td>
+                    </tr>
+
+                    <tr>
+                        <td>&amp;gt;</td>
+                        <td>&gt;</td>
+                        <td>Greater than</td>
+                    </tr>
+
+                    <tr>
+                        <td>&amp;copy;</td>
+                        <td>&copy;</td>
+                        <td>Copyright</td>
+                    </tr>
+
+                    <tr>
+                        <td>&amp;reg;</td>
+                        <td>&reg;</td>
+                        <td>Registered</td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+
+        <!-- Code Preview -->
+
+        <div class="code-container">
+
+            <h3>Code Preview Block</h3>
+
+            <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8" /&gt;
+    &lt;meta name="viewport"
+      content="width=device-width,
+      initial-scale=1.0" /&gt;
+    &lt;title&gt;My First Page&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Hello, World!&lt;/h1&gt;
+    &lt;p&gt;Welcome to HTML.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Image Gallery Section -->
+
+<section class="gallery-section">
+
+    <div class="gallery-heading">
+        <h1>🖼️ Image Gallery</h1>
+        <p>Demonstrating image attributes: width, height, alignment, spacing, and borders.</p>
+    </div>
+
+    <div class="gallery-container">
+
+        <!-- HTML5 Card -->
+
+        <div class="gallery-card">
+
+            <div class="gallery-image">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png"
+                     alt="HTML5">
+            </div>
+
+            <div class="gallery-text">
+                <h3>HTML5</h3>
+                <p>Image inside a paragraph — centered with border attribute.</p>
+            </div>
+
+        </div>
+
+
+        <!-- CSS3 Card -->
+
+        <div class="gallery-card">
+
+            <div class="gallery-image">
+                <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png"
+                     alt="CSS3">
+            </div>
+
+            <div class="gallery-text">
+                <h3>CSS3</h3>
+                <p>Image aligned left with hspace & vspace equivalent margins.</p>
+            </div>
+
+        </div>
+
+
+        <!-- JavaScript Card -->
+
+        <div class="gallery-card">
+
+            <div class="gallery-image">
+                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png"
+                     alt="JavaScript">
+            </div>
+
+            <div class="gallery-text">
+                <h3>JavaScript</h3>
+                <p>Image aligned right demonstrating float-right positioning.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Live Updates Section -->
+
+<section class="updates-section">
+
+    <div class="updates-heading">
+        <h1>🎞️ Live Updates</h1>
+        <p>Animated scrolling announcements (CSS-based marquee alternatives).</p>
+    </div>
+
+    <!-- Update 1 -->
+
+    <div class="marquee marquee1">
+        <div class="marquee-content">
+            <span>📢 Course Alert: Advanced React Patterns - Enroll Now!</span>
+            <span>🔥 Limited seats available for the Summer Bootcamp 2026!</span>
+        </div>
+    </div>
+
+    <!-- Update 2 -->
+
+    <div class="marquee marquee2">
+        <div class="marquee-content">
+            <span>🏆 Congratulations to our Top Learners of the Month!</span>
+            <span>🎓 500+ students graduated this quarter!</span>
+        </div>
+    </div>
+
+    <!-- Update 3 -->
+
+    <div class="marquee marquee3">
+        <div class="marquee-content">
+            <span>💻 JavaScript Masterclass starts Monday - Don't miss out!</span>
+            <span>🚀 Learn coding and build amazing websites!</span>
+        </div>
+    </div>
+
+    <!-- Update 4 -->
+
+    <div class="marquee marquee4">
+        <div class="marquee-content">
+            <span>📚 Learn JavaScript - The language of the web! Build interactive websites today.</span>
+            <span>✨ Start your web development journey today!</span>
+        </div>
+    </div>
+
+</section>
+
+<!-- Available Courses Section -->
+
+<section class="courses-section">
+
+    <div class="courses-heading">
+        <h1>📋 Available Courses</h1>
+        <p>Demonstrating unordered, ordered, and nested lists with different markers.</p>
+    </div>
+
+    <div class="courses-container">
+
+        <!-- Unordered Lists -->
+
+        <div class="course-card">
+
+            <h3>Unordered Lists</h3>
+
+            <p class="type">type: disc (default)</p>
+
+            <ul type="disc">
+                <li>HTML Fundamentals</li>
+                <li>CSS Basics</li>
+            </ul>
+
+            <p class="type">type: circle</p>
+
+            <ul type="circle">
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+            </ul>
+
+            <p class="type">type: square</p>
+
+            <ul type="square">
+                <li>React</li>
+                <li>Node.js</li>
+            </ul>
+
+            <p class="type">type: none</p>
+
+            <ul class="none-list">
+                <li>📦 Docker</li>
+                <li>☁️ AWS</li>
+            </ul>
+
+        </div>
+
+
+        <!-- Ordered Lists -->
+
+        <div class="course-card">
+
+            <h3>Ordered Lists</h3>
+
+            <p class="type">type: 1 (default)</p>
+
+            <ol type="1">
+                <li>Introduction to Web</li>
+                <li>Setting Up Environment</li>
+            </ol>
+
+            <p class="type">type: A</p>
+
+            <ol type="A">
+                <li>Frontend Development</li>
+                <li>Backend Development</li>
+            </ol>
+
+            <p class="type">type: a</p>
+
+            <ol type="a">
+                <li>Database Design</li>
+                <li>API Development</li>
+            </ol>
+
+            <p class="type">type: I, start=3</p>
+
+            <ol type="I" start="3">
+                <li>Advanced Patterns</li>
+                <li>Deployment</li>
+            </ol>
+
+        </div>
+
+
+        <!-- Nested Structure -->
+
+        <div class="course-card">
+
+            <h3>Nested Structure</h3>
+
+            <ol>
+
+                <li>
+                    <b>Web Development</b>
+
+                    <ul>
+                        <li>Module 1: HTML
+
+                            <ul>
+                                <li>Tags & Elements</li>
+                                <li>Attributes</li>
+                                <li>Forms</li>
+                            </ul>
+
+                        </li>
+
+                        <li>Module 2: CSS
+
+                            <ul>
+                                <li>Selectors</li>
+                                <li>Flexbox & Grid</li>
+                            </ul>
+
+                        </li>
+                    </ul>
+
+                </li>
+
+                <li>
+                    <b>Programming</b>
+
+                    <ul>
+                        <li>Module 1: JavaScript
+
+                            <ul>
+                                <li>Variables & Functions</li>
+                                <li>DOM Manipulation</li>
+                            </ul>
+
+                        </li>
+                    </ul>
+
+                </li>
+
+            </ol>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Technology Definitions Section -->
+
+<section class="definitions-section">
+
+    <div class="definitions-heading">
+        <h1>📖 Technology Definitions</h1>
+        <p>A definition list of key web technologies.</p>
+    </div>
+
+    <div class="definitions-container">
+
+        <div class="definition-card">
+            <h3>HTML</h3>
+            <p>
+                HyperText Markup Language — the standard language
+                for creating web pages and web applications.
+            </p>
+        </div>
+
+        <div class="definition-card">
+            <h3>CSS</h3>
+            <p>
+                Cascading Style Sheets — used to describe the
+                presentation and layout of HTML documents.
+            </p>
+        </div>
+
+        <div class="definition-card">
+            <h3>JavaScript</h3>
+            <p>
+                A high-level, interpreted programming language
+                that enables interactive web pages and dynamic content.
+            </p>
+        </div>
+
+        <div class="definition-card">
+            <h3>React</h3>
+            <p>
+                A JavaScript library for building user interfaces,
+                maintained by Meta and a community of developers.
+            </p>
+        </div>
+
+        <div class="definition-card">
+            <h3>Node.js</h3>
+            <p>
+                A runtime environment that executes JavaScript code
+                outside a web browser, enabling server-side development.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Quotes & Abbreviations Section -->
+
+<section class="quotes-section">
+
+    <div class="quotes-heading">
+        <h1>🗨️ Quotes & Abbreviations</h1>
+        <p>Using blockquote and abbr elements.</p>
+    </div>
+
+    <div class="quotes-container">
+
+        <!-- Quote Card -->
+
+        <div class="quote-card">
+
+            <blockquote>
+                "The Web as I envisaged it, we have not seen it yet.
+                The future is still so much bigger than the past."
+            </blockquote>
+
+            <p class="author">
+                — Tim Berners-Lee, inventor of the
+                <abbr title="World Wide Web">WWW</abbr>
+            </p>
+
+        </div>
+
+
+        <!-- Abbreviations Card -->
+
+        <div class="abbr-card">
+
+            <h3>Common Abbreviations</h3>
+
+            <p>
+                <abbr title="HyperText Markup Language">HTML</abbr>
+                is the foundation of all web content.
+            </p>
+
+            <p>
+                <abbr title="Cascading Style Sheets">CSS</abbr>
+                handles visual presentation and layout.
+            </p>
+
+            <p>
+                <abbr title="Application Programming Interface">API</abbr>
+                enables communication between software systems.
+            </p>
+
+            <p>
+                <abbr title="Document Object Model">DOM</abbr>
+                represents the page structure as a tree of objects.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Styling & Layout Enhancements -->
+
+<section class="styling-section">
+
+    <div class="styling-heading">
+        <h1>🎨 Styling & Layout Enhancements</h1>
+        <p>Demonstrating legacy font styling, centering, and horizontal rules with various attributes.</p>
+    </div>
+
+    <!-- Font Variations -->
+
+    <div class="font-card">
+
+        <h3>Font Variations</h3>
+
+        <p class="georgia">
+            font face="Georgia" size="4" color="teal" — Serif style text
+        </p>
+
+        <p class="courier">
+            font face="Courier New" size="3" color="orange" — Monospace style
+        </p>
+
+        <p class="arial">
+            font face="Arial" size="5" color="red" — Sans-serif display
+        </p>
+
+    </div>
+
+
+    <!-- Centered Content -->
+
+    <div class="center-box">
+
+        <h2>This content is centered</h2>
+        <p>Equivalent of the legacy &lt;center&gt; tag</p>
+
+    </div>
+
+
+    <!-- Horizontal Rules -->
+
+    <div class="hr-card">
+
+        <h3>Horizontal Rules (&lt;hr&gt;)</h3>
+
+        <p>width="100%", size="1" — Full width, thin</p>
+        <hr class="hr1">
+
+        <p>width="60%", size="3", align="center"</p>
+        <hr class="hr2">
+
+        <p>width="40%", align="left", color="orange"</p>
+        <hr class="hr3">
+
+        <p>width="80%", size="4", align="right"</p>
+        <hr class="hr4">
+
+    </div>
+
+</section>
+
+<!-- Website Content Structure -->
+
+<section class="structure-section">
+
+    <div class="structure-heading">
+        <h1>🧩 Website Content Structure</h1>
+        <p>A documentation-style layout combining headings, lists, and paragraphs.</p>
+    </div>
+
+
+    <!-- Chapter 1 -->
+
+    <div class="chapter-card">
+
+        <h2>Chapter 1: Introduction</h2>
+
+        <p>
+            This chapter covers the fundamentals of web technologies
+            and how the internet delivers content to users worldwide.
+        </p>
+
+        <ol>
+            <li>What is the Internet?</li>
+            <li>How Web Browsers Work</li>
+            <li>Client-Server Architecture</li>
+        </ol>
+
+    </div>
+
+
+    <!-- Chapter 2 -->
+
+    <div class="chapter-card">
+
+        <h2>Chapter 2: Web Design</h2>
+
+        <p>
+            Learn the principles of effective web design, including
+            layout, typography, and color theory.
+        </p>
+
+        <ul>
+            <li>
+                <b>Data Flow</b>
+
+                <p>
+                    Understanding how data moves between the frontend
+                    and backend through APIs and databases.
+                </p>
+
+                <ol>
+                    <li>Request & Response Cycle</li>
+                    <li>RESTful API Design</li>
+                    <li>State Management</li>
+                </ol>
+
+            </li>
+        </ul>
+
+    </div>
+
+
+    <!-- Chapter 3 -->
+
+    <div class="chapter-card">
+
+        <h2>Chapter 3: System Design</h2>
+
+        <p>
+            Explore the architecture and design patterns used in
+            building scalable web applications.
+        </p>
+
+        <ul>
+
+            <li>
+                <b>Input Design</b>
+
+                <p>
+                    Designing user-friendly forms and data entry interfaces.
+                </p>
+
+                <ul>
+                    <li>Form Validation</li>
+                    <li>Accessibility Considerations</li>
+                    <li>Error Handling & Feedback</li>
+                </ul>
+
+            </li>
+
+            <li>
+                <b>Output Design</b>
+
+                <p>
+                    Presenting data in a clear, actionable format for end users.
+                </p>
+
+                <ul>
+                    <li>Dashboards & Reports</li>
+                    <li>Data Visualization</li>
+                    <li>Export & Print Layouts</li>
+                </ul>
+
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- Success Story Section -->
+
+<section class="success-section">
+
+    <div class="success-heading">
+        <h1>🌟 Success Story</h1>
+        <p>A real-world example of how learning web technologies can change lives.</p>
+    </div>
+
+    <div class="success-card">
+
+        <!-- Image -->
+
+        <div class="success-image">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600"
+                 alt="Priya Sharma">
+        </div>
+
+
+        <!-- Content -->
+
+        <div class="success-content">
+
+            <h2>Priya Sharma</h2>
+
+            <span class="badge">
+                Self-Taught Developer → Senior Engineer
+            </span>
+
+            <blockquote>
+                "I started with zero knowledge of coding. Through
+                <b>dedication</b> and consistent practice, I went from
+                writing my first &lt;h1&gt; tag to leading a team of
+                12 engineers at a Fortune 500 company."
+            </blockquote>
+
+            <p>
+                Priya's journey began in <b>2019</b> when she discovered
+                <b>free HTML tutorials</b> online. Within
+                <i>six months</i>, she had built her first portfolio
+                website. By 2021, she landed her first
+                <b><i>junior developer</i></b> role.
+            </p>
+
+            <p>
+                Key milestones:
+                <mark>1,000+ hours of coding practice</mark>,
+                15 personal projects, and
+                <b>zero countless failures</b> that became lessons.
+            </p>
+
+            <p class="last-text">
+                H<sub>2</sub>O fueled her late-night sessions.
+                Her motto: "Dream big, code bigger!"
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
+
